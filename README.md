@@ -20,8 +20,6 @@
 
 <div align="center">
 
-## 🚀 Tecnologias
-
 <img align="center" alt="Kleiton-Csharp" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
 
 <img align="center" alt="Kleiton-Java" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
@@ -32,7 +30,7 @@
 
 <img align="center" alt="Kleiton-CSS" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
 
-<img align="center" alt="Kleiton-Javascript" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
+<img align="center" alt="Kleiton-JS" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
 
 <img align="center" alt="Kleiton-React" height="60" width="80" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
 
@@ -43,8 +41,6 @@
 <br><br>
 
 <div align="center">
-
-## 📱 Contato
 
 <a href="https://www.instagram.com/kkleitonsobrall/" target="_blank">
 <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
